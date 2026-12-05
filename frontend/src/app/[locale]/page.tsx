@@ -124,7 +124,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       '@type': 'WebSite',
       name: 'Audrius Morkūnas | Portfolio',
       url: 'https://morkunas.info',
-      alternateName: 'morkunas.info',
+      alternateName: 'Audrius Morkūnas | Portfolio',
     },
   ];
 
